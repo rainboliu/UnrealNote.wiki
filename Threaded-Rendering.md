@@ -1,4 +1,4 @@
-# [Threaded Rendering](https://docs.unrealengine.com/latest/INT/Programming/Rendering/ThreadedRendering/index.html)
+[Threaded Rendering in Official Website](https://docs.unrealengine.com/latest/INT/Programming/Rendering/ThreadedRendering/index.html)
 ## <font color="red">Game Thread and Rendering Thread </font> 
    * The entire renderer operates in its own thread that is a frame or two behind the game thread 
    * So, when reading and writing every memory, we should be carefully avoid __race conditions__ 
